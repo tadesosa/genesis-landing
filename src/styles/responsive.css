@@ -1,0 +1,72 @@
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .nav-links {
+    gap: 1.4rem;
+  }
+}
+@media (max-width: 960px) {
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+  .nav-burger {
+    display: block;
+  }
+  .split,
+  .head-row {
+    grid-template-columns: 1fr;
+  }
+  .head-row {
+    gap: 1.2rem;
+  }
+  .sticky-col {
+    position: static;
+  }
+  .testis {
+    grid-template-columns: 1fr;
+  }
+  .media-tall {
+    aspect-ratio: 16 / 11;
+  }
+  .radar-wrap {
+    max-width: 460px;
+  }
+  #mapa .split > .radar-wrap {
+    order: 2;
+  }
+}
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .pillars {
+    grid-template-columns: 1fr;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .hero-foot {
+    display: none;
+  }
+  .steps li {
+    grid-template-columns: 3.6rem 1fr;
+    padding: 1.5rem 0;
+  }
+  .steps .n {
+    font-size: 2rem;
+  }
+  .newsletter .btn {
+    width: 100%;
+    max-width: 400px;
+  }
+  .footer-cols {
+    gap: 3rem;
+  }
+  .radar .lbl {
+    font-size: 15px;
+    letter-spacing: 0.02em;
+  }
+}

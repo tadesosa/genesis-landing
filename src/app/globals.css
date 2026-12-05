@@ -1,0 +1,13 @@
+/*
+ * Estilos globales de la landing. El orden importa (cascada):
+ * tokens → base → componentes → secciones → responsive → movimiento.
+ * Para componentes nuevos y aislados se pueden usar CSS Modules (*.module.css).
+ */
+@import "../styles/tokens.css";
+@import "../styles/base.css";
+@import "../styles/buttons.css";
+@import "../styles/nav.css";
+@import "../styles/layout.css";
+@import "../styles/sections.css";
+@import "../styles/responsive.css";
+@import "../styles/motion.css";

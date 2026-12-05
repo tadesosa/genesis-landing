@@ -1,0 +1,34 @@
+/* ══════════════════════════════════════════════════════════
+   FRECUENCIA FORGEN · GÉNESIS LAB
+   Marca: manual "Frecuencia Forgen" (paleta + Kugile/Montserrat)
+   ══════════════════════════════════════════════════════════ */
+
+:root {
+  /* Paleta oficial del manual */
+  --mist: #eff4f9;
+  --sky: #8dc6d3;
+  --teal: #498496;
+  --navy: #102c54;
+  --plum: #5a3c62;
+  --ink: #0d141c;
+
+  /* Derivados */
+  --ink-2: #111b27;
+  --ink-3: #16243a;
+  --mist-2: #e3ecf3;
+  --line-dark: rgba(141, 198, 211, 0.14);
+  --line-light: rgba(16, 44, 84, 0.14);
+  --muted-dark: rgba(239, 244, 249, 0.62);
+  --muted-light: rgba(13, 20, 28, 0.62);
+
+  /* Tipografía: Kugile es la display oficial. Mientras no tengamos
+     la licencia web, Cormorant funciona como reemplazo.
+     --font-kugile / --font-cormorant / --font-montserrat las define next/font
+     (ver src/app/fonts.ts). Si --font-kugile no existe, cae a Cormorant. */
+  --font-display: var(--font-kugile, var(--font-cormorant)), "Times New Roman", serif;
+  --font-body: var(--font-montserrat), system-ui, sans-serif;
+
+  --pad-x: clamp(1.25rem, 6vw, 7rem);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --radius: 14px;
+}
