@@ -1,4 +1,4 @@
-import { MonoIcon } from "@/components/icons";
+import Image from "next/image";
 import { Arrow } from "@/components/ui/Arrow";
 import { SectionTag } from "@/components/ui/SectionTag";
 import { PILLARS } from "@/content/landing";
@@ -14,12 +14,13 @@ export function Laboratory() {
         </h2>
       </div>
       <div className="wrap split split-top">
-        <figure className="media media-tall reveal">
-          {/* TODO: reemplazar por la foto real del laboratorio (next/image) */}
-          <div className="ph ph-lab">
-            <MonoIcon />
-            <span>Foto del laboratorio</span>
-          </div>
+        <figure className="media media-tall media-photo reveal">
+          <Image
+            src="/media/facundo-taller.jpg"
+            alt="Facundo Gigli sentado en el piso durante un encuentro del laboratorio"
+            fill
+            sizes="(max-width: 900px) 100vw, 50vw"
+          />
         </figure>
         <div className="lab-copy">
           <p className="lead reveal">

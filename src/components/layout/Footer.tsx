@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { LogoIcon } from "@/components/icons";
 import { FOOTER_COLUMNS, SITE } from "@/content/site";
 
@@ -32,8 +33,8 @@ export function Footer() {
         <div className="footer-bottom">
           <span>© 2026 {SITE.name}</span>
           <span>
-            {/* TODO: páginas legales */}
-            <a href="#">Privacidad</a> · <a href="#">Términos y condiciones</a>
+            <Link href="/legales#privacidad">Privacidad</Link> ·{" "}
+            <Link href="/legales">Alcance y compromiso ético</Link>
           </span>
         </div>
       </div>

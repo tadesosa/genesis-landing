@@ -1,4 +1,5 @@
-import { MonoIcon } from "@/components/icons";
+import Image from "next/image";
+import Link from "next/link";
 import { Arrow } from "@/components/ui/Arrow";
 import { SectionTag } from "@/components/ui/SectionTag";
 
@@ -7,12 +8,13 @@ export function About() {
   return (
     <section className="section dark" id="nosotros">
       <div className="wrap split split-center">
-        <figure className="media media-portrait reveal">
-          {/* TODO: reemplazar por el retrato real (next/image) */}
-          <div className="ph ph-portrait">
-            <MonoIcon />
-            <span>Retrato natural · Blanco y negro</span>
-          </div>
+        <figure className="media media-portrait media-photo reveal">
+          <Image
+            src="/media/facundo-retrato.jpg"
+            alt="Retrato en blanco y negro de Facundo Gigli frente al mar"
+            fill
+            sizes="(max-width: 900px) 100vw, 520px"
+          />
         </figure>
         <div>
           <SectionTag number="07">Detrás del proyecto</SectionTag>
@@ -30,9 +32,9 @@ export function About() {
             No estoy acá para decirte cómo tenés que vivir. Estoy acá para compartir herramientas
             que te permitan descubrirlo por vos mismo.
           </p>
-          <a href="#contacto" className="link-arrow reveal">
+          <Link href="/historia" className="link-arrow reveal">
             Conocé mi historia <Arrow />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

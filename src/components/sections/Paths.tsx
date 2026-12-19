@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionTag } from "@/components/ui/SectionTag";
 import { SERVICES } from "@/content/landing";
 
@@ -17,10 +18,22 @@ export function Paths() {
         </div>
         <div className="cards">
           {SERVICES.map((service, i) => (
-            <a key={service.title} href={service.href} className="card reveal">
-              <div className={`card-media ph ph-${service.tone}`} aria-hidden="true">
-                <span>{String(i + 1).padStart(2, "0")}</span>
-              </div>
+            <a
+              key={service.title}
+              href={service.href}
+              className="card reveal"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {"image" in service ? (
+                <div className="card-media card-photo">
+                  <Image src={service.image} alt="" fill sizes="(max-width: 900px) 100vw, 25vw" />
+                </div>
+              ) : (
+                <div className={`card-media ph ph-${service.tone}`} aria-hidden="true">
+                  <span>{String(i + 1).padStart(2, "0")}</span>
+                </div>
+              )}
               <div className="card-body">
                 <h3>{service.title}</h3>
                 <p>{service.text}</p>
