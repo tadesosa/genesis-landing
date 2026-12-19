@@ -1,3 +1,5 @@
+import { whatsappLink } from "./site";
+
 /**
  * Textos en forma de lista de la landing. Los títulos con énfasis (<em>)
  * viven en cada componente de sección porque llevan marcado.
@@ -32,28 +34,29 @@ export const SERVICES = [
     title: "Consultoría individual",
     text: "Un proceso personalizado de comprensión y evolución, 1 a 1.",
     cta: "Conocer más",
-    href: "#contacto",
+    href: whatsappLink("¡Hola, Facu! Quiero saber más sobre la consultoría individual."),
     tone: "a",
   },
   {
     title: "Coaching grupal y talleres",
     text: "Aprender, compartir y experimentar en comunidad.",
     cta: "Explorar talleres",
-    href: "#contacto",
+    href: whatsappLink("¡Hola, Facu! Quiero saber más sobre el coaching grupal y talleres."),
     tone: "b",
+    image: "/media/espacio-talleres.jpg",
   },
   {
     title: "Meditaciones",
     text: "Espacios para cultivar presencia y conexión interior.",
     cta: "Explorar prácticas",
-    href: "#contacto",
+    href: whatsappLink("¡Hola, Facu! Quiero saber más sobre las meditaciones."),
     tone: "c",
   },
   {
     title: "Membresía mensual",
     text: "Programas, formación y acompañamiento continuo para tu desarrollo.",
     cta: "Ver programas",
-    href: "#contacto",
+    href: whatsappLink("¡Hola, Facu! Quiero saber más sobre la membresía mensual."),
     tone: "d",
   },
 ] as const;
@@ -67,10 +70,21 @@ export const METHOD_STEPS = [
   { title: "Creo", text: "Experimento nuevas posibilidades." },
 ];
 
-/** 08 — Testimonios (placeholders hasta tener relatos reales) */
-export const TESTIMONIALS = [1, 2, 3].map((n) => ({
-  quote: "Espacio reservado para el relato auténtico de un consultante.",
-  initials: `T${n}`,
-  name: `Testimonio ${n}`,
-  detail: "Proceso realizado",
-}));
+/** 08 — Testimonios: mensajes reales de consultantes (anónimos, enviados por Facundo). */
+export const TESTIMONIALS = [
+  {
+    quote:
+      "Gracias Facu de mi corazón, hoy me devolviste un poco de vida. Es muy importante para mí.",
+    detail: "Consultoría individual",
+  },
+  {
+    quote:
+      "Hoy puedo decir que aprendí lo que es el amor propio, que todo lo podemos lograr y que no hay límites para nada. Día a día siento cómo todo empieza a alinearse.",
+    detail: "Proceso de acompañamiento",
+  },
+  {
+    quote:
+      "Gracias de verdad por ser esa guía, por ser luz y mostrarme que se puede. Sin duda voy camino hacia mi mejor versión.",
+    detail: "Proceso de acompañamiento",
+  },
+];

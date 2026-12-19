@@ -18,7 +18,12 @@ export function Podcast() {
             Conversaciones, preguntas y reflexiones sobre lo que significa experimentar la vida
             siendo humanos.
           </p>
-          <a href="#contacto" className="btn btn-ghost reveal">
+          <a
+            href={SITE.podcast}
+            className="btn btn-ghost reveal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span className="play" aria-hidden="true" /> Explorar el podcast
           </a>
         </div>

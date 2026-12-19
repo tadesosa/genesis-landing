@@ -19,17 +19,17 @@ export function Testimonials() {
         </div>
         <div className="testis">
           {TESTIMONIALS.map((t) => (
-            <figure key={t.name} className="testi reveal">
+            <figure key={t.quote} className="testi reveal">
               <StarIcon className="testi-star" />
               <blockquote>
                 <p>{t.quote}</p>
               </blockquote>
               <figcaption>
                 <span className="avatar" aria-hidden="true">
-                  {t.initials}
+                  <StarIcon />
                 </span>
                 <div>
-                  <b>{t.name}</b>
+                  <b>Consultante</b>
                   <small>{t.detail}</small>
                 </div>
               </figcaption>

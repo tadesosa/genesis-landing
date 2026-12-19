@@ -8,7 +8,29 @@ export const SITE = {
     "Génesis Lab, Laboratorio de Evolución Humana. Explorá cómo pensás, sentís y decidís. Descubrí tu mapa personal.",
   instagram: "https://instagram.com/frecuenciaforgen",
   instagramHandle: "@frecuenciaforgen",
+  podcast: "https://open.spotify.com/show/033I9WFxPM0xs1mvs6ilqO",
+  /** WhatsApp de Facundo, formato internacional sin "+" (para wa.me). */
+  whatsapp: "5493364270516",
+  whatsappDisplay: "+54 9 336 427 0516",
+  // TODO: mostrarlo en la página cuando Facundo cree la cuenta.
+  email: "frecuenciaforgen@gmail.com",
   testHref: "/test",
+} as const;
+
+/** Link a WhatsApp con un mensaje ya escrito. */
+export function whatsappLink(message: string) {
+  return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;
+}
+
+/** Libro: "El Arte de Observarnos" (colección El Arte de Vivir). */
+export const BOOK = {
+  title: "El Arte de Observarnos",
+  collection: "El Arte de Vivir",
+  cover: "/media/portada-el-arte-de-observarnos.png",
+  sample: "/media/el-arte-de-observarnos-muestra.pdf",
+  buy: whatsappLink(
+    "¡Hola, Facu! Leí la primera experiencia de El Arte de Observarnos y me gustaría acceder al e-book completo. ¿Me compartís cómo adquirirlo?",
+  ),
 } as const;
 
 export type NavLink = { href: string; label: string; number: string };
@@ -32,19 +54,23 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: "Explorá",
     links: [
-      { href: "#laboratorio", label: "El laboratorio" },
-      { href: "#mapa", label: "Autoconocimiento" },
-      { href: "#caminos", label: "Servicios" },
-      { href: "#biblioteca", label: "Biblioteca" },
+      { href: "/#laboratorio", label: "El laboratorio" },
+      { href: "/#mapa", label: "Autoconocimiento" },
+      { href: "/#caminos", label: "Servicios" },
+      { href: "/#biblioteca", label: "Biblioteca" },
     ],
   },
   {
     title: "Conectá",
     links: [
       { href: SITE.instagram, label: "Instagram", external: true },
-      { href: "#podcast", label: "Podcast" },
-      { href: "#contacto", label: "Contacto" },
-      { href: "#contacto", label: "Preguntas frecuentes" },
+      { href: SITE.podcast, label: "Podcast", external: true },
+      {
+        href: whatsappLink("¡Hola, Facu! Vengo de la página de Frecuencia Forgen."),
+        label: "WhatsApp",
+        external: true,
+      },
+      { href: "/historia", label: "Mi historia" },
     ],
   },
 ];

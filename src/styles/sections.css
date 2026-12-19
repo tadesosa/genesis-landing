@@ -795,3 +795,87 @@
 .soon .lead {
   margin: 0 auto 2.4rem;
 }
+
+/* ── Fotos reales (next/image con fill) ───────────────────── */
+.media-photo,
+.card-photo {
+  position: relative;
+}
+.media-photo img,
+.card-photo img {
+  object-fit: cover;
+}
+.card-photo img {
+  object-position: center 60%;
+}
+.avatar svg {
+  width: 45%;
+  height: 45%;
+}
+.book-cover-photo {
+  padding: 0;
+  overflow: hidden;
+  background: #5a3c62;
+}
+.book-cover-photo::before {
+  display: none;
+}
+.book-cover-photo img {
+  object-fit: cover;
+}
+
+/* ── Páginas de texto (Mi historia, legales) ─────────────── */
+.textpage-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.4rem var(--pad-x);
+  background: var(--ink);
+  color: var(--mist);
+}
+.textpage {
+  background: var(--ink);
+  color: var(--mist);
+  padding: clamp(3rem, 8vw, 6rem) var(--pad-x) clamp(5rem, 10vw, 8rem);
+}
+.textpage .body {
+  margin-bottom: 1.2rem;
+}
+.textpage .lead {
+  margin-bottom: 2rem;
+}
+.textpage-photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin: 2.4rem 0;
+}
+.textpage-photo img {
+  object-fit: cover;
+  object-position: center 25%;
+}
+.textpage-block {
+  margin-top: 3.2rem;
+  padding-top: 2.4rem;
+  border-top: 1px solid rgba(239, 244, 249, 0.12);
+  scroll-margin-top: 2rem;
+}
+.textpage-block h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 1.2rem;
+}
+.textpage-sign {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.6rem;
+  margin: 2rem 0 2.4rem;
+}
+.textpage-note {
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
+  color: var(--muted-dark);
+}

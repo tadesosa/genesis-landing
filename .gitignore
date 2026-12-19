@@ -43,3 +43,4 @@ Thumbs.db
 
 # herramientas locales
 .claude/
+!.env.example
